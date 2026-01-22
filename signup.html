@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> 
+  
+</head>
+<body>
+ <h1>Sign Up for Github</h1> 
+ <button>Continue with Google</button>  
+    <button>Continue with Apple</button>
+    <p>or</p>
+    <form action="" method="post">
+        <div>
+            <label for="email">Email*</label> 
+            <input type="email" id="email" name="email" placeholder="your email" required> 
+        </div>
+        <div>
+            <label for="password">Password*</label> 
+            <input type="password" id="password" name="password" placeholder="your password" required>
+        </div>
+        <div>
+            <label for="username">Username*</label> 
+            <input type="text" id="username" name="username" placeholder="your username" required>
+        </div>
+        <div>
+            <label for="country">Your country or region</label> 
+            <select id="country" name="country">
+                <option value="select">Select</option>
+                <option value="us">United States</option>
+                <option value="uk">United Kingdom</option>
+                <option value="ca">Canada</option>
+                <option value="au">Australia</option>
+                <option value="other">other</option>
+            </select>
+        </div>
+        <div>
+            <p>Email Preferences</p>
+            <input type="checkbox" id="updates" name="updates">
+            <label for="updates">Send me occasional product updates, announcements, and offers.</label>
+        </div>
+        <input type="submit" value="Create account">
+    </form>
+</body>
+</html>
+
+<!--- The type attribute in input elements helps in input validation --->
+<!-- The required attribute ensures that the input field is filled before submission -->
+<!--- The form uses the POST method to securely send user data --->
+<!-- The ID attribute uniquely identifies each element -->
+ <!-- The name attribute is used to reference form data after a submission -->
+  <!-- The for attribute assigns a label to an input element -->

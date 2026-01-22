@@ -1,0 +1,42 @@
+<style>
+body{
+    background-color: #11a34e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    
+}
+.fname{
+    border: 1px solid #86a2a5;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: auto;
+
+}
+.radio-box{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border: 1px solid #86a2a5;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.radio-box input[type="radio"]{
+    margin-right: 15px;
+}
+button{
+    background-color: rgb(23, 8, 235);
+    color: black;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blue;
+    color: black;
+    transition: 2s;
+}
+</style>
